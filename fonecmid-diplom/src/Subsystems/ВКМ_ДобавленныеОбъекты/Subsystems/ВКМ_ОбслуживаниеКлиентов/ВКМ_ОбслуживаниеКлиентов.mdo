@@ -17,5 +17,6 @@
   <content>Document.ВКМ_НачислениеЗаработнойПлаты</content>
   <content>InformationRegister.ВКМ_УсловияОплатыСотрудников</content>
   <content>Document.ВКМ_НачислениеФиксированныхПремий</content>
+  <content>Document.ВКМ_ВыплатаЗарплаты</content>
   <parentSubsystem>Subsystem.ВКМ_ДобавленныеОбъекты</parentSubsystem>
 </mdclass:Subsystem>
