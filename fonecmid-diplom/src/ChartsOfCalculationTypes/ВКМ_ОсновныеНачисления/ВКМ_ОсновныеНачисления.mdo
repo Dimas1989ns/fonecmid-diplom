@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfCalculationTypes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7ce2674e-9924-4378-b0e4-2e5c8daaf608">
+  <producedTypes>
+    <objectType typeId="85771204-8a56-46c9-ad40-fa3758aabcec" valueTypeId="f1b4b530-be11-4886-804a-62369d93444f"/>
+    <refType typeId="97fe16b1-c44a-4f52-aff1-3ed4c9bc1d8f" valueTypeId="008caacb-dda9-4b9d-9ca8-ed87a21f3768"/>
+    <selectionType typeId="087b09ba-7959-4e25-9ee6-bae32d193a22" valueTypeId="f39d1e06-68cd-45e9-a625-9772a1fb2cde"/>
+    <listType typeId="fbcde247-5c55-4d3e-ade9-92f7e267de95" valueTypeId="4df8adaa-0439-45c2-a8f4-b9c0b72f550d"/>
+    <managerType typeId="640573d9-dda4-477a-b2f5-be9bea5581dc" valueTypeId="46ee9429-7e75-4a52-9892-cdb6b363f84a"/>
+    <displacingCalculationTypesType typeId="80d54801-6a12-43bb-9efb-3aa823a4b1d3" valueTypeId="74bbbbfe-9f1a-46b7-811b-50375d68a602"/>
+    <displacingCalculationTypesRowType typeId="4d427070-63ec-428d-bd83-081fd650182b" valueTypeId="4e32a1e4-e443-45c3-982b-db8782622f08"/>
+    <baseCalculationTypesType typeId="8c3bac0f-b0f6-4c67-b0f6-f712ab36d546" valueTypeId="5df51d6b-8fe7-497f-8897-4b67b213f740"/>
+    <baseCalculationTypesRowType typeId="ed17f737-28ab-453b-b185-31a9c9fad963" valueTypeId="ec2f8499-2b78-4213-a396-73d1d726da70"/>
+    <leadingCalculationTypesType typeId="9d8ae400-f8b3-4b6f-846f-4bcbd7de2536" valueTypeId="84cf8ed7-2c29-4e72-b7a7-c15f01a6ab2a"/>
+    <leadingCalculationTypesRowType typeId="13706bbc-31a9-41b3-b7c7-f474619ff682" valueTypeId="f2ba6d0b-1243-4f38-ae53-13f41170572f"/>
+  </producedTypes>
+  <name>ВКМ_ОсновныеНачисления</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.StandardAttribute.Code</inputByString>
+  <inputByString>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>DontUse</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Основные начисления</value>
+  </objectPresentation>
+  <codeLength>9</codeLength>
+  <descriptionLength>40</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <dependenceOnCalculationTypes>OnActionPeriod</dependenceOnCalculationTypes>
+  <baseCalculationTypes>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления</baseCalculationTypes>
+  <actionPeriodUse>true</actionPeriodUse>
+  <predefined>
+    <items id="35e89829-c0a1-4833-bedb-e40e28a756fc">
+      <name>Оклад</name>
+      <description>Оклад</description>
+      <code xsi:type="core:StringValue">
+        <value>1</value>
+      </code>
+      <displaced>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Отпуск</displaced>
+    </items>
+    <items id="2a97362b-0ae1-4224-9d1c-f799a277c7be">
+      <name>ПроцентОтРабот</name>
+      <description>Процент от работ</description>
+      <code xsi:type="core:StringValue">
+        <value>2</value>
+      </code>
+    </items>
+    <items id="f1b21410-abfd-4d55-ab8d-5ee896f060a8">
+      <name>Отпуск</name>
+      <description>Отпуск</description>
+      <code xsi:type="core:StringValue">
+        <value>3</value>
+      </code>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.Оклад</base>
+      <base>ChartOfCalculationTypes.ВКМ_ОсновныеНачисления.ПроцентОтРабот</base>
+    </items>
+  </predefined>
+</mdclass:ChartOfCalculationTypes>
