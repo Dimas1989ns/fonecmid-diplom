@@ -27,6 +27,7 @@
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ВКМ_НачислениеЗаработнойПлаты.Form.ФормаДокумента</defaultObjectForm>
   <registerRecords>CalculationRegister.ВКМ_Удержания</registerRecords>
   <registerRecords>CalculationRegister.ВКМ_ОсновныеНачисления</registerRecords>
   <registerRecords>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</registerRecords>
@@ -51,6 +52,15 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <forms uuid="53767013-436e-4523-9ae7-2b9cceb08fde">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <tabularSections uuid="f4dcf263-3d31-4f30-b302-4ce303f0b7e8">
     <producedTypes>
       <objectType typeId="8d099fd7-d966-4929-96c7-22874ecd64db" valueTypeId="9b651d44-64ca-47f3-aa1b-bf562c5c79d6"/>
@@ -59,7 +69,7 @@
     <name>Отпуска</name>
     <synonym>
       <key>ru</key>
-      <value>Отпуска</value>
+      <value>Отпуска сотрудников</value>
     </synonym>
     <attributes uuid="86f46464-5280-44a8-950b-f4e54d1a0f8a">
       <name>Сотрудник</name>
@@ -79,7 +89,7 @@
       <name>ДатаНачала</name>
       <synonym>
         <key>ru</key>
-        <value>Дата начала</value>
+        <value>Начало отпуска</value>
       </synonym>
       <type>
         <types>Date</types>
@@ -96,7 +106,7 @@
       <name>ДатаОкончания</name>
       <synonym>
         <key>ru</key>
-        <value>Дата окончания</value>
+        <value>Окончание отпуска</value>
       </synonym>
       <type>
         <types>Date</types>
