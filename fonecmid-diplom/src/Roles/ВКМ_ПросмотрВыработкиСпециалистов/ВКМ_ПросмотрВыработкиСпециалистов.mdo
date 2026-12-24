@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b5e66629-c1bd-461e-94db-4edb6bda7fd3">
+  <name>ВКМ_ПросмотрВыработкиСпециалистов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр выработки специалистов</value>
+  </synonym>
+</mdclass:Role>

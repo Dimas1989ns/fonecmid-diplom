@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d304677e-5603-46ba-9c80-8c12a8273953">
+  <name>ВКМ_ПросмотрКадровыхОтчетов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Просмотр кадровых отчетов</value>
+  </synonym>
+</mdclass:Role>

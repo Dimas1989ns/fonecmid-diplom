@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ca9d71a4-2d64-43de-860e-d75ba0cb4f5f">
+  <producedTypes>
+    <selectionType typeId="e14f96da-86cb-467a-be26-ffcd563ac6e5" valueTypeId="4ae5e221-a2ec-4a3d-82e9-233d5e3e61f8"/>
+    <listType typeId="07af8dd2-9cab-4747-a3df-7005ee56778c" valueTypeId="837dc1c5-6370-4a79-a60a-0832a8814d2b"/>
+    <managerType typeId="23594d0f-c327-4ecd-b08b-53cc2a35f8bf" valueTypeId="9affb1ff-2cbf-4d75-ab87-ef5a73d9b4c1"/>
+    <recordSetType typeId="c0816948-e089-4e25-8629-82fd89b06f0e" valueTypeId="4c3e9332-c63d-4ee4-8e86-e250a24fa8fb"/>
+    <recordKeyType typeId="7b917235-2c67-4907-8826-2171d7ede0e0" valueTypeId="65f50964-1ea2-4a1f-85f7-ff45b80b89c2"/>
+    <recordType typeId="9df35f62-93f2-456e-bc39-157ef75552a0" valueTypeId="6bec533b-e16f-416a-85eb-aa0b7417fad1"/>
+  </producedTypes>
+  <name>ВКМ_ПлановыеОтпуска</name>
+  <synonym>
+    <key>ru</key>
+    <value>Плановые отпуска</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="e30650db-fe86-43bf-bade-bb5fa70dfcea">
+    <name>Дней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>5</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="d030778b-1218-4524-8ea0-6e230f0055c2">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
