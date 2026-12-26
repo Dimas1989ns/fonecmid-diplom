@@ -181,7 +181,7 @@
 				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
 					<dcscor:parameter>Период</dcscor:parameter>
 					<dcscor:value xsi:nil="true"/>
-					<dcsset:userSettingID>6f2979e8-6011-4c3b-96e9-bd0eca46a08f</dcsset:userSettingID>
+					<dcsset:userSettingID>ec32c3cb-2e4b-4985-a333-471d66762c3a</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">

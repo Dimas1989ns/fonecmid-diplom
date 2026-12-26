@@ -68,7 +68,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Акт об оказания услуг	</v8:content>
+							<v8:content>Акт об оказаных услугах	</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -451,10 +451,10 @@
 		<width>105</width>
 	</format>
 	<format>
-		<width>141</width>
+		<width>127</width>
 	</format>
 	<format>
-		<width>179</width>
+		<width>206</width>
 	</format>
 	<format>
 		<width>112</width>

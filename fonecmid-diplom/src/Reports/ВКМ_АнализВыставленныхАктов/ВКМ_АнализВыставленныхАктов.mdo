@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8ba64f0-0ea8-473d-994d-cf4e6167f51a">
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4e2eccca-647e-4add-b0ed-57b1688f19e0">
   <producedTypes>
-    <objectType typeId="0ac29726-409f-43e8-82be-2d3f1307189c" valueTypeId="fa384812-7be3-4716-a58a-bce7e93072d1"/>
-    <managerType typeId="3464733f-3b66-41a9-9757-97acb3a83866" valueTypeId="d376064f-8518-42fd-a534-5c4abe018a7d"/>
+    <objectType typeId="cf183b8a-0cbc-4337-91d5-645ac1df0731" valueTypeId="218fade4-f024-40f0-adad-013cc62de9e6"/>
+    <managerType typeId="21a3fbe6-c1c8-4472-8e80-2798e9c71c12" valueTypeId="36a85523-0590-40d2-91cb-9fc4f3e4e9a8"/>
   </producedTypes>
   <name>ВКМ_АнализВыставленныхАктов</name>
   <synonym>
@@ -11,7 +11,7 @@
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <mainDataCompositionSchema>Report.ВКМ_АнализВыставленныхАктов.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
-  <templates uuid="89d60bc5-4d7d-4da7-a518-b9d836f74568">
+  <templates uuid="5aa67d86-8deb-4abf-9e27-cf1432781b65">
     <name>ОсновнаяСхемаКомпоновкиДанных</name>
     <synonym>
       <key>ru</key>
